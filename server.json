@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.dleon55/como-voy",
+  "title": "¿Cómo voy? · Preguntas de práctica para exámenes de México",
+  "description": "Preguntas de práctica con explicación para exámenes de México (EXANI-II, UNAM, IPN, EGEL Plus).",
+  "websiteUrl": "https://plataforma.lionsystems.com.mx",
+  "repository": {
+    "url": "https://github.com/dleon55/como-voy-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://plataforma.lionsystems.com.mx/mcp"
+    }
+  ]
+}
